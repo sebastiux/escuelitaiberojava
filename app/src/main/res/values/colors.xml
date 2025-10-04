@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores por defecto -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Colores temáticos del Chavo -->
+    <color name="chavo_yellow">#FFFFD93D</color>
+    <color name="chavo_orange">#FFFF9F43</color>
+    <color name="chavo_red">#FFE84118</color>
+    <color name="chavo_brown">#FF4A3728</color>
+    <color name="chavo_light_green">#FFD4F1C5</color>
+    <color name="chavo_green">#FF6AB04C</color>
+    <color name="chavo_light_blue">#FFC7ECEE</color>
+    <color name="chavo_blue">#FF4BCFFA</color>
+</resources>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group
+        android:scaleX="0.8"
+        android:scaleY="0.8"
+        android:translateX="10.8"
+        android:translateY="10.8">
+
+        <!-- Barril icónico del Chavo (simplificado) -->
+        <!-- Base del barril -->
+        <path
+            android:fillColor="#8B4513"
+            android:pathData="M35,45 L73,45 L73,85 L35,85 Z" />
+
+        <!-- Aros del barril -->
+        <path
+            android:fillColor="#654321"
+            android:pathData="M33,50 L75,50 L75,54 L33,54 Z" />
+        <path
+            android:fillColor="#654321"
+            android:pathData="M33,65 L75,65 L75,69 L33,69 Z" />
+        <path
+            android:fillColor="#654321"
+            android:pathData="M33,80 L75,80 L75,83 L33,83 Z" />
+
+        <!-- Libro encima del barril -->
+        <path
+            android:fillColor="#E84118"
+            android:pathData="M40,32 L68,32 L68,48 L40,48 Z" />
+
+        <!-- Detalles del libro -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M44,36 L64,36 L64,38 L44,38 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M44,40 L60,40 L60,42 L44,42 Z" />
+
+        <!-- Lápiz -->
+        <path
+            android:fillColor="#FFC93C"
+            android:pathData="M60,25 L66,25 L66,40 L60,40 Z"
+            android:rotation="15"
+            android:pivotX="63"
+            android:pivotY="32" />
+
+        <!-- Punta del lápiz -->
+        <path
+            android:fillColor="#4A3728"
+            android:pathData="M63,18 L60,25 L66,25 Z"
+            android:rotation="15"
+            android:pivotX="63"
+            android:pivotY="32" />
+    </group>
+</vector>

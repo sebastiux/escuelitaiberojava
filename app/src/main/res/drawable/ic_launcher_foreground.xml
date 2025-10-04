@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Letra E grande estilo escolar -->
+    <path
+        android:fillColor="#E84118"
+        android:pathData="M35,30 L75,30 L75,38 L45,38 L45,48 L70,48 L70,56 L45,56 L45,70 L75,70 L75,78 L35,78 Z" />
+
+    <!-- Sombra/contorno -->
+    <path
+        android:fillColor="#4A3728"
+        android:strokeWidth="2"
+        android:strokeColor="#4A3728"
+        android:pathData="M35,30 L75,30 L75,38 L45,38 L45,48 L70,48 L70,56 L45,56 L45,70 L75,70 L75,78 L35,78 Z"
+        android:fillType="nonZero"
+        android:fillAlpha="0" />
+</vector>
