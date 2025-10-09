@@ -12,6 +12,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.EscuelitaIbero">
         <activity
+            android:name=".VerCalificacionesActivity"
+            android:exported="false" />
+        <activity
             android:name=".AlumnosAdapter"
             android:exported="false" />
         <activity

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="2dp"
+    app:cardBackgroundColor="@android:color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp">
+
+        <!-- Clave y nombre de materia -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/textViewClave"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="MAT-1"
+                android:textSize="14sp"
+                android:textColor="@color/chavo_blue"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/textViewNombreMateria"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Álgebra Lineal:"
+                android:textSize="16sp"
+                android:textColor="@color/chavo_brown"
+                android:layout_marginTop="2dp" />
+
+        </LinearLayout>
+
+        <!-- Calificación con círculo de color -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            app:cardCornerRadius="28dp"
+            app:cardElevation="0dp"
+            app:cardBackgroundColor="#F5F5F5">
+
+            <TextView
+                android:id="@+id/textViewCalificacion"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="10.00"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:gravity="center" />
+
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

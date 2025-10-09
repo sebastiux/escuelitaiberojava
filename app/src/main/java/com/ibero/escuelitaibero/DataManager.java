@@ -108,6 +108,16 @@ public class DataManager {
         return materias;
     }
 
+    public int actualizarMateria(Materia materia) {
+        ContentValues valores = new ContentValues();
+        valores.put("nombre", materia.getNombre());
+        valores.put("creditos", materia.getCreditos());
+
+        // No actualizamos la clave porque es la llave primaria
+        return miBase.update("materias", valores, "clave = ?",
+                new String[]{materia.getClave()});
+    }
+
     public int eliminarMateria(String clave) {
         return miBase.delete("materias", "clave = ?", new String[]{clave});
     }

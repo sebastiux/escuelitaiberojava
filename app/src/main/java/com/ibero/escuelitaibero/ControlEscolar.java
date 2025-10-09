@@ -31,9 +31,8 @@ public class ControlEscolar extends AppCompatActivity {
         });
 
         // Click en Profesores
+        // Click en Profesores (ahora Materias)
         cardButtonProfesores.setOnClickListener(v -> {
-            //Toast.makeText(this, "Módulo de Profesores", Toast.LENGTH_SHORT).show();
-
             Intent intent = new Intent(ControlEscolar.this, ProfesControl.class);
             startActivity(intent);
         });
